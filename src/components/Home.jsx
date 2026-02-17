@@ -1,8 +1,10 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next'; // 1. Import hook
 import welcome2 from '../assets/login.png';
 
 const LandingPage = () => {
+  const { t } = useTranslation(); // 2. Initialize t function
   const navigate = useNavigate();
 
   const handleRoleSelect = (role) => {
@@ -18,14 +20,13 @@ const LandingPage = () => {
         {/* Left Side: Text Content */}
         <div className="w-full md:w-1/2 text-center md:text-left space-y-6">
           <h2 className="text-blue-600 font-bold tracking-widest uppercase text-sm">
-            India's Trusted Building Platform
+            {t('landing.hero.badge')}
           </h2>
           <h1 className="text-4xl md:text-6xl font-black text-slate-900 leading-tight">
-            Welcome to <span className="text-blue-600">Saarthi</span> Mistry & Labour
+            {t('landing.hero.title_welcome')} <span className="text-blue-600">{t('landing.hero.title_brand')}</span> {t('landing.hero.title_rest')}
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed">
-            Are you here to find a skilled mistry or are you looking for daily work? 
-            Join 5000+ verified professionals today.
+            {t('landing.hero.description')}
           </p>
 
           {/* Action Buttons */}
@@ -34,13 +35,13 @@ const LandingPage = () => {
               onClick={() => handleRoleSelect('user')} 
               className="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl font-bold shadow-lg shadow-blue-200 transition-all active:scale-95"
             >
-              I'm Finding a Mistry
+              {t('landing.buttons.find_mistry')}
             </button>
             <button 
               onClick={() => handleRoleSelect('mistry')} 
               className="px-8 py-4 bg-white border-2 border-green-500 text-green-600 hover:bg-green-50 rounded-2xl font-bold transition-all active:scale-95"
             >
-              I'm a Mistry/Labour
+              {t('landing.buttons.am_mistry')}
             </button>
           </div>
         </div>
@@ -58,24 +59,24 @@ const LandingPage = () => {
         </div>
       </div>
 
-      {/* Trust Stats (Extra Touch) */}
+      {/* Trust Stats */}
       <div className="bg-slate-900 py-10 mt-10">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
             <p className="text-blue-400 text-2xl font-bold">5000+</p>
-            <p className="text-slate-400 text-xs uppercase tracking-widest">Verified Mistry</p>
+            <p className="text-slate-400 text-[10px] uppercase tracking-widest">{t('landing.stats.verified_mistry')}</p>
           </div>
           <div>
             <p className="text-blue-400 text-2xl font-bold">10k+</p>
-            <p className="text-slate-400 text-xs uppercase tracking-widest">Projects Done</p>
+            <p className="text-slate-400 text-[10px] uppercase tracking-widest">{t('landing.stats.projects_done')}</p>
           </div>
           <div>
             <p className="text-blue-400 text-2xl font-bold">24/7</p>
-            <p className="text-slate-400 text-xs uppercase tracking-widest">Support</p>
+            <p className="text-slate-400 text-[10px] uppercase tracking-widest">{t('landing.stats.support')}</p>
           </div>
           <div>
-            <p className="text-blue-400 text-2xl font-bold">Safe</p>
-            <p className="text-slate-400 text-xs uppercase tracking-widest">Daily Payments</p>
+            <p className="text-blue-400 text-2xl font-bold">{t('landing.stats.safe_text')}</p>
+            <p className="text-slate-400 text-[10px] uppercase tracking-widest">{t('landing.stats.daily_payments')}</p>
           </div>
         </div>
       </div>

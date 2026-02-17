@@ -1,0 +1,325 @@
+{
+  "brand": {
+    "first_part": "S",
+    "middle_part": "AAR",
+    "last_part": "THI"
+  },
+  "nav_links": {
+    "home": "Home",
+    "my_bookings": "My Bookings",
+    "recent_searches": "Recent Searches",
+    "near_me": "Near Me"
+  },
+  "categories": {
+    "all": "All Categories",
+    "mistry": "Mistry",
+    "labour": "Labour",
+    "painter": "Painter",
+    "plumber": "Plumber",
+    "electrician": "Electrician"
+  },
+  "user_stats": {
+    "mistry_count": "Mistry",
+    "searches": "Searches"
+  },
+  "buttons": {
+    "signup": "Signup"
+  },
+  "registration": {
+    "side_info": {
+      "title": "Grow your Business!",
+      "description": "Join 5000+ verified mistrys in India. Register once and get new work every day.",
+      "feature_payment": "Daily Payment Guaranteed",
+      "feature_trust": "Verified Badge for Trust",
+      "footer_tag": "Saarthi Partners 2025"
+    },
+    "form": {
+      "title": "Become a Partner",
+      "subtitle": "Fill in your details so people can find you.",
+      "label_name": "Full Name",
+      "placeholder_name": "e.g. Mohammed Zahid",
+      "label_exp": "Experience (Years)",
+      "placeholder_exp": "e.g. 12",
+      "label_location": "Location (City)",
+      "placeholder_location": "Okhla, Delhi",
+      "label_profession": "Profession",
+      "label_specialization": "Specializations (Select all that apply)",
+      "label_rate": "Expected Daily Rate",
+      "rate_min": "₹400 (Min)",
+      "rate_max": "₹2500 (Max)",
+      "button_submit": "Complete Registration"
+    },
+    "professions": {
+      "senior": "Senior Mistry",
+      "helper": "Helper / Labour",
+      "specialist": "Specialist"
+    },
+    "skills": {
+      "rcc": "RCC Structure",
+      "brickwork": "Brickwork",
+      "tiles": "Tiles",
+      "plaster": "Plaster",
+      "marble": "Marble",
+      "painting": "Painting"
+    }
+  },
+  "auth": {
+    "register_side": {
+      "title": "Register to Make Your Home \n with your Choice"
+    },
+    "form": {
+      "title": "Create Account",
+      "subtitle": "Join us to start building your dream.",
+      "label_email": "Your email",
+      "placeholder_email": "name@flowbite.com",
+      "label_password": "Your password",
+      "label_repeat_password": "Repeat password",
+      "agree_text": "I agree with the",
+      "terms": "terms and conditions",
+      "button_submit": "Register new account"
+    }
+  },
+   "login": {
+    "left_side": {
+      "welcome": "Welcome",
+      "again": "Again!",
+      "slogan": "\"India's No. 1 trusted website for finding {{worker}}. Helping families build their {{home}}.\"",
+      "worker_text": "Mistry & Labour",
+      "home_text": "Sweet Home"
+    },
+    "form": {
+      "title": "Login to Account",
+      "subtitle": "Enter your mobile number and password.",
+      "label_mobile": "Your Mobile No.",
+      "placeholder_mobile": "+91 98765 43210",
+      "label_password": "Your Password",
+      "placeholder_password": "••••••••",
+      "remember": "Remember me",
+      "forgot": "Forgot Password?",
+      "btn_submit": "Submit",
+      "new_user": "New User?",
+      "register_link": "Register Now"
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "India's Trusted Building Platform",
+      "title_welcome": "Welcome to",
+      "title_brand": "Saarthi",
+      "title_rest": "Mistry & Labour",
+      "description": "Are you here to find a skilled mistry or are you looking for daily work? Join 5000+ verified professionals today."
+    },
+    "buttons": {
+      "find_mistry": "I'm Finding a Mistry",
+      "am_mistry": "I'm a Mistry/Labour"
+    },
+    "stats": {
+      "verified_mistry": "Verified Mistry",
+      "projects_done": "Projects Done",
+      "support": "Support",
+      "daily_payments": "Safe Daily Payments",
+      "safe_text": "Safe"
+    }
+  },
+  "search": {
+    "header": {
+      "title_find": "FIND YOUR",
+      "title_expert": "EXPERT",
+      "title_partner": "PARTNER",
+      "available_experts": "Available Experts: {{count}}",
+      "all_india": "All India",
+      "all_categories": "All Categories"
+    },
+    "card": {
+      "verified": "Verified",
+      "exp": "Exp.",
+      "projects": "Projects",
+      "rate_label": "Rate / Day",
+      "btn_contact": "Contact Now",
+      "btn_busy": "Busy"
+    },
+    "professions": {
+      "Mistry": "Mistry",
+      "Carpenter": "Carpenter",
+      "Electrician": "Electrician",
+      "Plumber": "Plumber",
+      "Painter": "Painter",
+      "Welder": "Welder",
+      "Roffer": "Roffer",
+      "HVAC Technician": "HVAC Technician"
+    },
+    "specializations": {
+      "RCC Structure": "RCC Structure",
+      "Brickwork": "Brickwork",
+      "Furniture": "Furniture",
+      "Doors": "Doors",
+      "Wiring": "Wiring",
+      "Repair": "Repair",
+      "Pipe Fitting": "Pipe Fitting",
+      "Leakage": "Leakage",
+      "Texture": "Texture",
+      "Wall Art": "Wall Art",
+      "Iron Gate": "Iron Gate",
+      "Grills": "Grills",
+      "Tin Shed": "Tin Shed",
+      "Waterproofing": "Waterproofing",
+      "AC Repair": "AC Repair",
+      "Ducting": "Ducting",
+      "Tiles": "Tiles",
+      "Marble": "Marble",
+      "Panel Board": "Panel Board",
+      "Tap Repair": "Tap Repair",
+      "Exterior Paint": "Exterior Paint",
+      "Steel Work": "Steel Work",
+      "Modular Kitchen": "Modular Kitchen",
+      "Plaster": "Plaster",
+      "Foundation": "Foundation"
+    }
+  },
+  "dashboard": {
+    "nav": {
+      "home": "Home",
+      "dash": "Dashboard",
+      "stats_bar": "Jobs: {{jobs}} | Earnings: ${{amt}}",
+      "btn_signup": "Sign Up"
+    },
+    "header": {
+      "title": "Mistry",
+      "subtitle": "Dashboard",
+      "desc": "Manage your profile, view job requests, and track earnings."
+    },
+    "stats": {
+      "active_jobs": "Active Jobs",
+      "total_earnings": "Total Earnings",
+      "avg_rating": "Avg Rating",
+      "coming_soon": "Recent Job Requests (Coming Soon)",
+      "analytics": "Profile Performance Analytics"
+    },
+    "news": {
+      "header_title": "Industry News & Updates",
+      "header_desc": "New information related to your work and updates on government facilities.",
+      "btn_view_all": "View All News",
+      "items": {
+        "item1": {
+          "tag": "Govt Scheme • Feb 2025",
+          "title": "PMAY-U 2.0 Launch: Workers to get chance to build houses",
+          "desc": "Under PMAY-U 2.0, the government has announced special subsidies for building and construction workers to build their houses."
+        },
+        "item2": {
+          "tag": "New Tech • 2025",
+          "title": "Rising craze of Modular Construction",
+          "desc": "Now there's less on-site work and more off-site fabrication. Mistrys can earn 40% more by learning Modular and Prefabricated work."
+        },
+        "item3": {
+          "tag": "E-Shram Update • Jan 2025",
+          "title": "31 crore workers registered on e-Shram portal",
+          "desc": "e-Shram card holders have now been linked with Ayushman Bharat, providing free treatment up to ₹5 lakh."
+        },
+        "item4": {
+          "tag": "Safety Rules • New",
+          "title": "New rules for High-Rise Building Safety",
+          "desc": "According to the New Labor Code 2025, employers must provide free safety gear and a free annual health check-up to every mistry."
+        }
+      }
+    },
+    "footer": {
+      "about": "India's most trusted platform for Mistry and Laborers. We give hard work its true identity.",
+      "quick_links": "Quick Links",
+      "contact_us": "Contact Us",
+      "links": {
+        "works": "How it Works",
+        "safety": "Safety Guidelines",
+        "privacy": "Privacy Policy",
+        "support": "Support Center"
+      },
+      "rights": "All rights reserved."
+    }
+  },
+  "home": {
+    "banner": {
+      "title": "Find Your Local",
+      "subtitle": "Mistry & Labour",
+      "placeholder_loc": "Location",
+      "placeholder_cat": "Category",
+      "btn_search": "Search Now"
+    },
+    "why_connect": {
+      "title": "Why Connect",
+      "title_highlight": "with Us?",
+      "desc": "Find reliable, local mistry and laborers for your home projects. Get matched by location, save time, and ensure quality work.",
+      "feat_local": "Local Experts",
+      "feat_quick": "Quick Match",
+      "feat_verified": "Verified Work"
+    },
+    "services": {
+      "title": "Our Services",
+      "items": {
+        "mistry": {
+          "title": "Mistry",
+          "desc": "Our workforce is the backbone of any project. They bring discipline and structural expertise, ensuring every brick and pillar is placed with precision."
+        },
+        "carpenter": {
+          "title": "Carpenter",
+          "desc": "From intricate furniture to sturdy frameworks, our carpenters are masters of their craft, blending traditional techniques with modern designs."
+        },
+        "electrician": {
+          "title": "Electrician",
+          "desc": "Safety and reliability are our top priorities. Our electricians are Current Kings, trained to handle complex wiring and repairs."
+        },
+        "plumber": {
+          "title": "Plumber",
+          "desc": "Our plumbers are the Ustads of flow. They ensure your building's plumbing and drainage systems are flawless and durable."
+        },
+        "painter": {
+          "title": "Painter",
+          "desc": "We don’t just paint; we protect and beautify. Our painters provide high-quality finishes, ensuring your walls look vibrant."
+        },
+        "welder": {
+          "title": "Welder",
+          "desc": "For strength that lasts, our Super Welders use precision heat and pressure to create bonds as strong as their dedication."
+        },
+        "roofer": {
+          "title": "Roofer",
+          "desc": "Our roofers are specialists in protecting your space from the elements, ensuring your structure is leak-proof and weather-resistant."
+        },
+        "hvac": {
+          "title": "HVAC Technician",
+          "desc": "Keeping your environment Cool Headed, our technicians are experts in installing heating and cooling systems for comfort."
+        }
+      }
+    },
+    "new_mistry": {
+      "title": "Newly Registered",
+      "subtitle": "Mistry",
+      "status_available": "Available",
+      "status_busy": "Busy",
+      "badge_verified": "Verified",
+      "badge_pending": "Pending",
+      "label_specialization": "Specialization",
+      "btn_view": "View Profile",
+      "done_text": "Done"
+    },
+    "footer": {
+      "tagline": "Your Path to Excellence",
+      "col_company": "Company",
+      "links": {
+        "story": "Our Story",
+        "news": "News",
+        "event": "Event",
+        "support": "Support",
+        "donates": "Donates"
+      },
+      "contact": {
+        "title": "Get in Touch",
+        "name": "Full Name",
+        "email": "Your Email",
+        "msg": "Message",
+        "name_ph": "Enter your name",
+        "email_ph": "Enter your email",
+        "msg_ph": "How can we help?",
+        "btn_signup": "Sign Up Now"
+      },
+      "rights": "Specified Mistry Finder. All rights reserved."
+    }
+  }
+}

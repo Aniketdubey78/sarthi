@@ -1,17 +1,19 @@
 import React from 'react';
 import welcome from '../assets/login.png';
-// Note: Ensure Label, TextInput, Checkbox, Button, Link are imported from 'flowbite-react'
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
+import { useTranslation } from 'react-i18next'; // 1. Import hook
 
 function Registered() {
+    const { t } = useTranslation(); // 2. Initialize t function
+
     return (
         <div className="min-h-screen bg-gray-50 flex items-center justify-center p-6">
             <div className="max-w-5xl w-full bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row items-center">
                 
                 {/* LEFT SIDE: Content & Image */}
                 <div className="w-full md:w-1/2 bg-blue-600 p-8 md:p-12 text-white flex flex-col justify-center items-center text-center">
-                    <h1 className="text-3xl md:text-4xl font-extrabold mb-6 leading-tight">
-                        Register to Make Your Home <br/> with your Choice
+                    <h1 className="text-3xl md:text-4xl font-extrabold mb-6 leading-tight whitespace-pre-line">
+                        {t('auth.register_side.title')}
                     </h1>
                     <img 
                         src={welcome} 
@@ -23,40 +25,46 @@ function Registered() {
                 {/* RIGHT SIDE: Form */}
                 <div className="w-full md:w-1/2 p-8 md:p-12">
                     <div className="mb-8">
-                        <h2 className="text-2xl font-bold text-gray-800">Create Account</h2>
-                        <p className="text-gray-500">Join us to start building your dream.</p>
+                        <h2 className="text-2xl font-bold text-gray-800">{t('auth.form.title')}</h2>
+                        <p className="text-gray-500">{t('auth.form.subtitle')}</p>
                     </div>
 
                     <form className="flex flex-col gap-4">
                         <div>
                             <div className="mb-2 block">
-                                <Label htmlFor="email2" value="Your email" />
+                                <Label htmlFor="email2" value={t('auth.form.label_email')} />
                             </div>
-                            <TextInput id="email2" type="email" placeholder="name@flowbite.com" required shadow />
+                            <TextInput 
+                                id="email2" 
+                                type="email" 
+                                placeholder={t('auth.form.placeholder_email')} 
+                                required 
+                                shadow 
+                            />
                         </div>
                         <div>
                             <div className="mb-2 block">
-                                <Label htmlFor="password2" value="Your password" />
+                                <Label htmlFor="password2" value={t('auth.form.label_password')} />
                             </div>
                             <TextInput id="password2" type="password" required shadow />
                         </div>
                         <div>
                             <div className="mb-2 block">
-                                <Label htmlFor="repeat-password" value="Repeat password" />
+                                <Label htmlFor="repeat-password" value={t('auth.form.label_repeat_password')} />
                             </div>
                             <TextInput id="repeat-password" type="password" required shadow />
                         </div>
                         <div className="flex items-center gap-2 my-2">
                             <Checkbox id="agree" />
                             <Label htmlFor="agree" className="flex">
-                                I agree with the&nbsp;
+                                {t('auth.form.agree_text')}&nbsp;
                                 <a href="#" className="text-blue-600 hover:underline font-medium">
-                                    terms and conditions
+                                    {t('auth.form.terms')}
                                 </a>
                             </Label>
                         </div>
                         <Button type="submit" className="bg-blue-600 hover:bg-blue-700 h-12 text-lg">
-                            Register new account
+                            {t('auth.form.button_submit')}
                         </Button>
                     </form>
                 </div>

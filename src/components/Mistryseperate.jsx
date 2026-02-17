@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-
+import { useTranslation } from 'react-i18next'; 
 
 const allWorkers = [
   { id: 101, name: 'Mohammed Zahid', location: 'Okhla, Delhi', rating: 4.9, experience: "12 years", profession: "Mistry", specialization: ["RCC Structure", "Brickwork"], dailyRate: 1200, isVerified: true, available: true, projectsCompleted: 240 },
@@ -21,35 +21,41 @@ const allWorkers = [
 ];
 
 const SearchResults = () => {
+  const { t } = useTranslation();
   const location = useLocation();
   const { location: searchLoc, category } = location.state || {};
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans">
       
-      
+      {/* Header Section */}
       <div className="bg-slate-900 text-white py-16 px-6 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/20 rounded-full blur-3xl -mr-20 -mt-20"></div>
         <div className="absolute bottom-0 left-0 w-48 h-48 bg-blue-500/10 rounded-full blur-3xl -ml-10 -mb-10"></div>
         
         <div className="max-w-7xl mx-auto relative z-10 text-center md:text-left">
-          <h1 className="text-4xl md:text-5xl font-black italic tracking-tighter mb-4">
-            FIND YOUR <span className="text-blue-500">EXPERT</span> PARTNER
+          <h1 className="text-4xl md:text-5xl font-black italic tracking-tighter mb-4 uppercase">
+            {t('search.header.title_find')} <span className="text-blue-500">{t('search.header.title_expert')}</span> {t('search.header.title_partner')}
           </h1>
           <div className="flex flex-wrap items-center gap-3 text-slate-400 font-medium">
-            <span className="bg-slate-800 px-4 py-1.5 rounded-full border border-slate-700">📍 {searchLoc || 'All India'}</span>
-            <span className="bg-slate-800 px-4 py-1.5 rounded-full border border-slate-700">🛠️ {category || 'All Categories'}</span>
-            <span className="text-blue-400 font-bold ml-2">Available Experts: {allWorkers.length}</span>
+            <span className="bg-slate-800 px-4 py-1.5 rounded-full border border-slate-700">
+               📍 {searchLoc || t('search.header.all_india')}
+            </span>
+            <span className="bg-slate-800 px-4 py-1.5 rounded-full border border-slate-700">
+               🛠️ {category || t('search.header.all_categories')}
+            </span>
+            <span className="text-blue-400 font-bold ml-2">
+               {t('search.header.available_experts', { count: allWorkers.length })}
+            </span>
           </div>
         </div>
       </div>
 
-      
+      {/* Grid Section */}
       <div className="max-w-7xl mx-auto p-6 md:p-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
           {allWorkers.map((m) => (
             <div key={m.id} className="bg-white rounded-3xl overflow-hidden shadow-lg shadow-slate-200 border border-slate-100 group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
-              
               
               <div className="p-6 pb-0 flex justify-between items-start">
                 <div className="bg-blue-50 p-3 rounded-2xl text-2xl">
@@ -57,12 +63,11 @@ const SearchResults = () => {
                 </div>
                 {m.isVerified && (
                   <span className="bg-green-100 text-green-700 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full flex items-center gap-1">
-                    ✓ Verified
+                    ✓ {t('search.card.verified')}
                   </span>
                 )}
               </div>
 
-             
               <div className="p-6 pt-4">
                 <div className="flex justify-between items-center mb-1">
                   <h3 className="text-xl font-bold text-slate-800 truncate">{m.name}</h3>
@@ -72,32 +77,36 @@ const SearchResults = () => {
                   </div>
                 </div>
                 
-                <p className="text-xs font-bold text-blue-600 uppercase tracking-wide mb-3">{m.profession}</p>
+                {/* Profession Translation */}
+                <p className="text-xs font-bold text-blue-600 uppercase tracking-wide mb-3">
+                    {t(`search.professions.${m.profession}`)}
+                </p>
                 
                 <div className="space-y-2 text-sm text-slate-500 mb-4">
                   <div className="flex items-center gap-2">📍 <span>{m.location}</span></div>
-                  <div className="flex items-center gap-2">💼 <span>{m.experience} Exp.</span></div>
-                  <div className="flex items-center gap-2">🏗️ <span>{m.projectsCompleted}+ Projects</span></div>
+                  <div className="flex items-center gap-2">💼 <span>{m.experience} {t('search.card.exp')}</span></div>
+                  <div className="flex items-center gap-2">🏗️ <span>{m.projectsCompleted}+ {t('search.card.projects')}</span></div>
                 </div>
 
-                
+                {/* Specialization Translation */}
                 <div className="flex flex-wrap gap-2 mb-6">
                   {m.specialization.map((spec, i) => (
-                    <span key={i} className="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded-md italic">#{spec}</span>
+                    <span key={i} className="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded-md italic">
+                        #{t(`search.specializations.${spec}`)}
+                    </span>
                   ))}
                 </div>
 
-                
                 <div className="border-t border-slate-50 pt-5 flex items-center justify-between">
                   <div>
-                    <p className="text-[10px] text-slate-400 font-bold uppercase">Rate / Day</p>
+                    <p className="text-[10px] text-slate-400 font-bold uppercase">{t('search.card.rate_label')}</p>
                     <p className="text-lg font-black text-slate-900">₹{m.dailyRate}</p>
                   </div>
                   <button 
                     disabled={!m.available}
                     className={`px-6 py-3 rounded-2xl font-bold text-sm transition-all active:scale-95 shadow-lg ${m.available ? 'bg-slate-900 text-white hover:bg-blue-600 shadow-slate-200' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}`}
                   >
-                    {m.available ? 'Contact Now' : 'Busy'}
+                    {m.available ? t('search.card.btn_contact') : t('search.card.btn_busy')}
                   </button>
                 </div>
               </div>
