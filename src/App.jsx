@@ -13,13 +13,14 @@ import SearchResults from './components/Mistryseperate.jsx';
 import Loginform from './components/Login.jsx'
 import MistryRegistration from './components/Register.jsx'
 import Registered from './components/ClietRegiser.jsx'
+import Navbarn from './components/Modernbar.jsx'
 
 function App() {
  
 
   return (
     <>
-      <Router>
+      {/* <Router>
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/user" element={<UserHome />} />
@@ -29,9 +30,9 @@ function App() {
           <Route path="/register" element={<MistryRegistration/>} />
            <Route path="/clientregister" element={<Registered/>} />
       </Routes>
-    </Router>
+    </Router> */}
 
-
+     <Navbarn/>
     </>
   )
 }

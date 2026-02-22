@@ -9,7 +9,7 @@ const MistryDashboard = () => {
   const handlepage = () => {
     navigate('/login/mistry')
   }
-  const handleLanguageChange = (e) => {
+  const handleLanguageChange = (e) => { s
     i18n.changeLanguage(e.target.value);
   };
 
